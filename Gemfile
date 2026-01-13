@@ -4,7 +4,7 @@ source 'https://rubygems.org'
 
 gem 'devise', '~> 4.9', '>= 4.9.4'
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem 'rails', '~> 8.1.1'
+gem 'rails', '~> 8.1.2'
 gem 'ruby-lsp'
 # Use postgresql as the database for Active Record
 gem 'pg', '~> 1.1'
