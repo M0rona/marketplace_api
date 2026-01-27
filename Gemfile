@@ -50,7 +50,7 @@ group :development, :test do
   gem 'debug', platforms: %i[mri windows], require: 'debug/prelude'
 
   gem 'factory_bot_rails', '~> 6.5', '>= 6.5.1'
-  gem 'faker', '~> 1.6', '>= 1.6.6'
+  gem 'faker', '~> 3.6'
 
   # Audits gems for known security defects (use config/bundler-audit.yml to ignore issues)
 
