@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-gem 'devise', '~> 4.9', '>= 4.9.4'
+gem 'devise', '~> 5.0'
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem 'rails', '~> 8.1.1'
 gem 'ruby-lsp'
